@@ -4,14 +4,14 @@ version = 4
 
 [[package]]
 name = "merge-structs"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "merge-structs-derive",
 ]
 
 [[package]]
 name = "merge-structs-derive"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "quote",
  "syn",

@@ -252,11 +252,29 @@ fn with_attribute_uses_custom_fns() {
         name: "new".into(),
         score: NoMerge(3), // smaller -> keep_max keeps 5
     });
-    assert_eq!(a, HasForeign { name: "new".into(), score: NoMerge(5) });
+    assert_eq!(
+        a,
+        HasForeign {
+            name: "new".into(),
+            score: NoMerge(5)
+        }
+    );
 
-    let out = HasForeign { name: "old".into(), score: NoMerge(1) }
-        .merge_into(HasForeign { name: "new".into(), score: NoMerge(9) });
-    assert_eq!(out, HasForeign { name: "new".into(), score: NoMerge(9) });
+    let out = HasForeign {
+        name: "old".into(),
+        score: NoMerge(1),
+    }
+    .merge_into(HasForeign {
+        name: "new".into(),
+        score: NoMerge(9),
+    });
+    assert_eq!(
+        out,
+        HasForeign {
+            name: "new".into(),
+            score: NoMerge(9)
+        }
+    );
 }
 
 // 8. `#[merge(bound = "...")]`: override the default `T: Merge` param bound. Reusing

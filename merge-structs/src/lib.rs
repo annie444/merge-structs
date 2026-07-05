@@ -25,7 +25,7 @@
 //! Enable the `derive` feature to generate impls for your own structs. Each field is
 //! merged with its own `Merge` / `MergeOwned` impl:
 //!
-//! ```ignore
+//! ```
 //! use merge_structs::{Merge, MergeOwned};
 //!
 //! #[derive(Merge, MergeOwned)]
@@ -42,7 +42,8 @@
 //! behavior, mirroring serde's `#[serde(with = "...")]`. The module supplies whichever
 //! of `merge` / `merge_into` the derive(s) you use require:
 //!
-//! ```ignore
+//! ```
+//! # use merge_structs::{Merge, MergeOwned};
 //! mod latest {
 //!     use std::time::Instant;
 //!     pub fn merge(this: &mut Instant, other: &Instant) { *this = *other; }

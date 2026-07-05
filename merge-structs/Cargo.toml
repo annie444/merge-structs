@@ -15,7 +15,7 @@ categories.workspace = true
 merge-structs-derive = { path = "../merge-structs-derive", optional = true, version = "0.1" }
 
 [features]
-default = []
+default = ["derive"]
 derive = ["dep:merge-structs-derive"]
 
 [dev-dependencies]

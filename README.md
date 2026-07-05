@@ -24,7 +24,7 @@ assert_eq!("keep".to_string().merge_into(String::new()), "keep"); // empty is ig
 
 ## Deriving
 
-Enable the `derive` feature:
+Enable the `derive` feature: (enabled by default)
 
 ```toml
 [dependencies]
