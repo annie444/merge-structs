@@ -1,0 +1,22 @@
+[package]
+name = "merge-structs"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description.workspace = true
+authors.workspace = true
+readme.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+repository.workspace = true
+categories.workspace = true
+
+[dependencies]
+merge-structs-derive = { path = "../merge-structs-derive", optional = true, version = "0.1" }
+
+[features]
+default = []
+derive = ["dep:merge-structs-derive"]
+
+[dev-dependencies]
+merge-structs-derive = { path = "../merge-structs-derive" }

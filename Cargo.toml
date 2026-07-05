@@ -1,0 +1,16 @@
+[workspace]
+resolver = "3"
+members = ["merge-structs", "merge-structs-derive"]
+default-members = ["merge-structs"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+description = "Make your structs mergeable"
+authors = ["Analetta \"Annie\" Ehler <annie.ehler.4@gmail.com>"]
+readme = "README.md"
+homepage = "https://github.com/annie444/merge-structs"
+keywords = ["merge", "structs", "derive", "rust", "macros"]
+repository = "https://github.com/annie444/merge-structs.git"
+categories = ["rust-patterns"]
